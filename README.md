@@ -1,2 +1,1 @@
-# orbital-trade
-Orbital Trade — Real-time 3D simulator of interplanetary logistics and resource exchange networks.
+# Orbital Trade\n\nReal-time 3D simulator of interplanetary logistics and resource exchange networks.\n\n**Tech:** Three.js · Orbital mechanics visualization\n\nVadym Rogynskyi · 2026
